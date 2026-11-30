@@ -2,7 +2,7 @@
 
 A Home in Elysia is a small, cozy 2D farming and exploration game being made as a personal project. The player explores a neglected farm, grows crops, and gradually makes the place feel like home.
 
-The game is designed for short, relaxed play sessions, with touch controls and local saves as priorities. It is intended for one player and does not require accounts, a backend, or online features.
+The game is designed for short, relaxed play sessions, with touch controls and local saves as priorities. It is intended for one player and does not require accounts, a backend, or online features. Players choose their own To-Do items; completing them awards XP and helps them level up, without requiring a fixed quest chain.
 
 ## Project status
 
@@ -30,7 +30,7 @@ The target is to finish the MVP by **April 2027**.
 3. **Time, inventory, and saves:** Add the day/night cycle, inventory, and local save/load.
 4. **Polish:** Improve the visuals and controls, add a title and pause screen, and prepare the web deployment.
 
-The MVP is a single small farm and one complete planting-to-harvest loop. Larger worlds, multiplayer, accounts, cloud saves, crafting, and other expanded features are out of scope for the MVP.
+The MVP is a single small farm, one complete planting-to-harvest loop, and a simple To-Do list that awards XP for completed items. Larger worlds, multiplayer, accounts, cloud saves, crafting, and other expanded features are out of scope for the MVP.
 
 ## Getting started
 

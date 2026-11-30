@@ -27,6 +27,8 @@ The game should have a small amount of story, but gameplay is the priority.
 - Pixel-art presentation.
 - No pressure to play every day.
 - No real-world timers required for normal gameplay.
+- Player-directed progression; do not require a fixed quest chain.
+- Completing items in the player's To-Do list awards XP and contributes to leveling up.
 - Local-first saving.
 - Designed for mobile screens from the beginning.
 - Expandable architecture without premature complexity.
@@ -199,7 +201,21 @@ Requirements:
 
 Do not implement complex equipment, crafting or trading yet.
 
-### G. Saving and loading
+### G. To-Do list and progression
+
+The game also serves as a lightweight personal productivity tool. The player chooses what to work on through their own To-Do list rather than following a required sequence of quests.
+
+Requirements:
+
+- Let the player create and manage To-Do items.
+- Completing a To-Do item awards XP.
+- Track player XP and level.
+- Keep task completion optional; do not require daily streaks or real-world timers.
+- Keep XP rewards and level thresholds data-driven or configurable so they can be balanced later.
+
+Do not make a quest chain necessary for farm progression. The details of task fields, XP amounts, and level rewards remain to be designed.
+
+### H. Saving and loading
 
 The game must save locally.
 
@@ -213,6 +229,8 @@ Persist:
 - Crop growth progress.
 - Soil states.
 - Basic world state.
+- To-Do items and their completion state.
+- Player XP and level.
 
 Requirements:
 
@@ -228,9 +246,11 @@ No backend or user accounts are necessary for the MVP.
 
 ---
 
-## 4. Gameplay loop
+## 4. Core play loops
 
-The first playable version should support this complete loop:
+The first playable version should support the farming loop and the productivity progression loop. Neither should depend on a fixed quest sequence.
+
+### Farming loop
 
 1. Open the game.
 2. Walk around the property.
@@ -246,6 +266,13 @@ The first playable version should support this complete loop:
 12. Confirm that progress was saved.
 
 This loop must work reliably before additional content is introduced.
+
+### Productivity progression loop
+
+1. Add personal items to the To-Do list.
+2. Complete an item when ready.
+3. Receive XP and make progress toward the next level.
+4. See the updated task list and progression after reopening the game.
 
 ---
 
@@ -361,7 +388,7 @@ Adjust this structure if Expo Router or another required Expo convention calls f
 - Test different screen sizes.
 - Fix gameplay and performance issues.
 
-**Acceptance criteria:** A complete, playable small farming game is available through a web deployment.
+**Acceptance criteria:** A complete, playable small farming game with To-Do based XP progression is available through a web deployment.
 
 ---
 
