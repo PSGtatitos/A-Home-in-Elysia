@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cetd0e4kpc46b"]
+
+[ext_resource type="PackedScene" uid="uid://cigf80vegmnky" path="res://scenes/player/player.tscn" id="1_dphjl"]
+
+[node name="World" type="Node2D" unique_id=763694861]
+
+[node name="Ground" type="Polygon2D" parent="." unique_id=501904468]
+color = Color(0.4862745, 0.9882353, 0, 1)
+polygon = PackedVector2Array(-800, -600, 800, -600, 800, 600, -800, 600)
+
+[node name="Player" parent="." unique_id=42326931 instance=ExtResource("1_dphjl")]
